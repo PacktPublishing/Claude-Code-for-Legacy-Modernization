@@ -2,7 +2,7 @@
 
 Companion exercises for *Claude Code for Legacy Modernization*. This repository contains a fictional GBP fee-settlement batch designed for evidence-led modernization practice.
 
-**Book:** <https://leanpub.com/claude-code-modernization>
+**Book:** [Packt](https://www.packtpub.com/en-gb/product/claude-code-for-legacy-modernization-9781808814327) and [Amazon](https://www.amazon.co.uk/dp/B0HNS5F16L)
 
 **Repository:** <https://github.com/PacktPublishing/Claude-Code-for-Legacy-Modernization>
 
